@@ -60,16 +60,27 @@ the server for directories and for the people adding it to their clients.
 | `solve_linear` | Cut parts from lengths of stock with the least waste: the bars used, each cut's place, the drops worth keeping. |
 | `validate_sheet` | Check a cut list of rectangles from sheets without solving it. |
 | `solve_sheet` | Cut rectangles from sheets for a panel saw or a CNC router: each sheet's parts, saw cuts and leftovers. |
-| `start_nest` | Queue a true-shape nest of saved parts, or of rectangles and circles, on sheets. |
-| `start_load` | Queue a load of cartons onto pallets, or of pallets into trucks and containers. |
+| `start_nest` | Queue a true-shape nest of saved parts, or of rectangles and circles, on sheets, with an optional name. |
+| `start_load` | Queue a load of cartons onto pallets, or of pallets into trucks and containers, with an optional name. |
 | `get_job_status` | Tell where a nest or load stands. |
-| `get_plan_report` | Read a finished nest or load: its figures, layouts, loading steps, axle checks and export links. |
+| `list_jobs` | List the newest nests and loads, or find one by part of its name. |
+| `rename_job` | Name a nest or load, or change or clear its name, for its lists and files. |
+| `cancel_job` | Stop a queued or running nest or load, freeing your solver for other work. |
+| `get_plan_report` | Read a finished nest or load: its figures, layouts, loading steps, axle checks, export links and a link that opens it in NestSolver. |
+| `get_plan_export` | Hand back a finished plan's file to save, with a link that downloads it for an hour: a nest's DXF drawing or cut DXF, one sheet as SVG or a LightBurn, SheetCam or CypCut file, or a load's CSV or Excel workbook. The cut DXF and CypCut files come laid out for the workspace's default machine, or the one asked for. |
 | `get_usage` | Read this month's search time and what's left. |
 | `list_parts` | List the workspace's saved parts for nesting. |
+| `import_parts` | Save the parts of a DXF, DWG or SVG drawing into the part library, ready to nest. |
 | `list_spaces` | List the workspace's saved cartons, pallets and vehicles. |
+| `list_machines` | List the machines you cut on, each with the cut file it expects. |
+| `save_machine` | Add or change a machine and the cut file it expects: layers, colours and unit. |
+| `remove_machine` | Remove a machine you no longer cut on. |
 
-The checks, status, plan, usage and list tools only read. No tool deletes
-anything or reaches past your workspace. The full reference is at
+The checks, status, plan, export, usage and list tools only read; `rename_job`
+changes only a job's name, `cancel_job` only stops a job that hasn't
+finished, `save_machine` changes only a machine's setup, and
+`remove_machine` deletes only the machine it names. No tool reaches past
+your workspace. The full reference is at
 [docs.nestsolver.com/mcp-tools](https://docs.nestsolver.com/mcp-tools).
 
 ## What it needs

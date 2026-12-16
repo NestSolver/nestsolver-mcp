@@ -2,9 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.nestsolver/nestsolver",
   "title": "NestSolver",
-  "description": "Plan cut lists for bars and sheets, true-shape nests, and truck and pallet loads.",
-  "version": "1.0.0",
+  "description": "Cut list optimizer and true-shape nesting for wood, metal and CNC; pallet, truck and container loads",
+  "version": "1.0.1",
   "websiteUrl": "https://nestsolver.com/mcp",
+  "repository": {
+    "url": "https://github.com/NestSolver/nestsolver-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://nestsolver.com/static/images/brand/app-icon.png",
